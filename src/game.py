@@ -17,23 +17,53 @@ class Scene:
 
 story_states = {
     "start": {
-        "text": "This is the starting scene.",
-        "options": ["Go left", "Go right"],
-        "next_states": ["start_goleft", "start_goright"],
+        "text": "Welcome to the game. Press LEFT or RIGHT to choose an option.\nThen, press ENTER to continue.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["intro", "intro"],
+        "background": "scene1"
+        },
+    "intro": {
+        "text": "Welcome to Alderhall Manor. You recieved an anonymous\ninvitation to attend a party here. What will you do first?",
+        "options": ["Interact with the other guests.", "Grab a bite to eat."],
+        "next_states": ["intro_1", "intro_2"],
         "background": "scene1"
     },
-    "start_goleft": {
-        "text": "You have chosen to go left!",
-        "options": ["Look to the left", "Look to the right"],
-        "next_states": ["goleft_lookleft", "goleft_lookright"],
+    "intro_1": {
+        "text": "The party seems to be in full swing. You encounter a lone\npartygoer and strike up a conversation.",
+        "options": ["'What brings you here tonight?'"],
+        "next_states": ["intro_1.2"],
         "background": "scene1"
-    },
-    "start_goright": {
-        "text": "You have chosen to go right!\nThis is a bonus message!",
-        "options": ["Look to the left", "Look to the right"],
-        "next_states": ["goright_lookleft", "goright_lookright"],
-        "background": "scene2"
-    }
+        },
+    "intro_1.2": {
+        "text": "'I recieved an invitation in the mail not too long ago.\nI haven't a clue who it's from. Do you know who's hosting?'",
+        "options": ["'Unfortunately, no. I'm in the same predictament.'"],
+        "next_states": ["intro_1.3"],
+        "background": "scene1"
+        },
+    "intro_1.3": {
+        "text": "'That's a shame. I think I'll look for the host next, if you\ncare to join me.'",
+        "options": ["Go with them.", "Politely decline."],
+        "next_states": ["scene1", "intro_1.4"],
+        "background": "scene1"
+        },
+    "intro_1.4": {
+        "text": "'I think I'll stay in the main room for now. I hope to see you around, though.'",
+        "options": ["Continue."],
+        "next_states": ["scene3"],
+        "background": "scene1"
+        },
+    "intro_2": {
+        "text": "You head over to the refreshments table to get a drink and a small\nplate of food. From there, you watch the rest of the party unfold.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene2", "scene2"],
+        "background": "scene1"
+        },
+    "scene2": {
+        "text": "From here, you notice a lone partygoer leave the room. You're\nunsure where they're going, but you decide to stay here.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene3", "scene3"],
+        "background": "scene1"
+        },
 }
 
 backgrounds = {
@@ -42,7 +72,6 @@ backgrounds = {
 }
 
 def display_story(state):
-    # screen.fill('Black')
     font = pygame.font.SysFont('Cambria Math', 24)
     text = font.render(story_states[state]["text"], True, 'White')
     screen.blit(text, (50, 50))
