@@ -29,39 +29,27 @@ story_states = {
         "background": "scene1"
     },
     "intro_1": {
-        "text": "The party seems to be in full swing. You encounter a lone\npartygoer and strike up a conversation.",
-        "options": ["'What brings you here tonight?'"],
-        "next_states": ["intro_1.2"],
+        "text": "The party seems to be in full swing. You encounter a lone\npartygoer and strike up a conversation. He seems friendly.",
+        "options": ["Stay a while longer.", "Politely excuse yourself."],
+        "next_states": ["intro_1.1", "intro_1.2"],
+        "background": "scene1"
+        },
+    "intro_1.1": {
+        "text": "You learn that he also does not why he recieved an invitation.\nHe'll be looking for the host, to hopefully find out more.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_1", "scene_1"],
         "background": "scene1"
         },
     "intro_1.2": {
-        "text": "'I recieved an invitation in the mail not too long ago.\nI haven't a clue who it's from. Do you know who's hosting?'",
-        "options": ["'Unfortunately, no. I'm in the same predictament.'"],
-        "next_states": ["intro_1.3"],
-        "background": "scene1"
-        },
-    "intro_1.3": {
-        "text": "'That's a shame. I think I'll look for the host next, if you\ncare to join me.'",
-        "options": ["Go with them.", "Politely decline."],
-        "next_states": ["scene1", "intro_1.4"],
-        "background": "scene1"
-        },
-    "intro_1.4": {
-        "text": "'I think I'll stay in the main room for now. I hope to see you around, though.'",
-        "options": ["Continue."],
-        "next_states": ["scene3"],
+        "text": "You excuse yourself from the conversation and go converse with\nother guests. You see him leave the room out of the corner of your eye.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_1", "scene_1"],
         "background": "scene1"
         },
     "intro_2": {
-        "text": "You head over to the refreshments table to get a drink and a small\nplate of food. From there, you watch the rest of the party unfold.",
+        "text": "You head to the refreshments table to get something to eat.\nOut of the corner of your eye, you see one of the guests exit the room.",
         "options": ["Continue.", "Continue."],
-        "next_states": ["scene2", "scene2"],
-        "background": "scene1"
-        },
-    "scene2": {
-        "text": "From here, you notice a lone partygoer leave the room. You're\nunsure where they're going, but you decide to stay here.",
-        "options": ["Continue.", "Continue."],
-        "next_states": ["scene3", "scene3"],
+        "next_states": ["scene_1", "scene_1"],
         "background": "scene1"
         },
 }
