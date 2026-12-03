@@ -52,12 +52,79 @@ story_states = {
         "next_states": ["scene_1", "scene_1"],
         "background": "scene1"
         },
+    "scene_1": {
+        "text": "The party continues, and you watch from the distance. You watch\na couple dancing with one another, looking quite intoxicated.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_1.1", "scene_1.1"],
+        "background": "scene1"
+        },
+    "scene_1.1": {
+        "text": "You watch as the woman breaks away from the dance, laughing easily.\nShe excuses herself from the party and heads to another room.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_2", "scene_2"],
+        "background": "scene1"
+        },
+    "scene_2": {
+        "text": "Not long after, a scream rings out from the second floor.",
+        "options": ["Go see what's wrong.", "Hang back. It might be dangerous."],
+        "next_states": ["scene_2.1", "scene_2.4"],
+        "background": "scene1"
+        },
+    "scene_2.1": {
+        "text": "You follow the sudden crowd rushing to see what caused the\ncommotion. You find the intoxicated woman looking distressed.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_2.2", "scene_2.2"],
+        "background": "scene1"
+        },
+    "scene_2.2": {
+        "text": "She tells everyone in a shaky voice that she's found a body in\none of the bedrooms. A panicked whisper ripples through the crowd.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_2.3", "scene_2.3"],
+        "background": "scene1"
+        },
+    "scene_2.2": {
+        "text": "She tells everyone in a shaky voice that she's found a dead body in\none of the bedrooms. A panicked whisper ripples through the crowd.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_2.3", "scene_2.3"],
+        "background": "scene1"
+        },
+    "scene_2.3": {
+        "text": "Suddenly, the man you conversed with earlier shows up. He\ntells everyone not to worry, and that he will call the authorities.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_3", "scene_3"],
+        "background": "scene1"
+        },
+    "scene_2.4": {
+        "text": "You stay in the main hall as a majority of the crowd\nfiles out of the room. It's suddenly much more quiet.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_2.5", "scene_2.5"],
+        "background": "scene1"
+        },
+    "scene_2.5": {
+        "text": "It's only you and a few others left in the room, now. You hear the\ndistant chatter of those who went to see the commotion.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_2.6", "scene_2.6"],
+        "background": "scene1"
+        },
+    "scene_2.6": {
+        "text": "Suddenly, the overhead lights go out, and you are plunged\ninto darkness. Then, footsteps rapidly approach--",
+        "options": ["You should--", "--get out of here"],
+        "next_states": ["ending_1", "ending_1"],
+        "background": "scene1"
+        },
+    "ending_1": {
+        "text": "But it is too late. You have reached an ending.\nENDING 1: LEFT BEHIND",
+        "options": ["Try Again?", "Try Again?"],
+        "next_states": ["intro", "intro"],
+        "background": "scene1"
+        },
 }
 
 backgrounds = {
     "scene1": Scene("test_background1.jpg"),
     "scene2": Scene("test_background2.jpg")
 }
+# BACKGROUNDS TO ADD: Main hall, hallway, blank
 
 def display_story(state):
     font = pygame.font.SysFont('Cambria Math', 24)
