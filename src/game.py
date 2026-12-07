@@ -226,6 +226,72 @@ story_states = {
         "next_states": ["scene_5", "scene_5"],
         "background": "scene1"
         },
+    "scene_5": {
+        "text": "Another body has been found. It is the man who just left the room.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_5.1", "scene_5.1"],
+        "background": "scene1"
+        },
+    "scene_5.1": {
+        "text": "As the room falls into another nervous frenzy, a thought strikes you...\nWhat do all of the people who have died have in common?",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_5.2", "scene_5.2"],
+        "background": "scene1"
+        },
+    "scene_5.2": {
+        "text": "...Has there been anyone else with them when they left the crowd?\nYou decide to test your theory...but who to ask?",
+        "options": ["Approach the man who phoned the authorities.", "Approach the man who believes you aren't the culprit."],
+        "next_states": ["scene_5.3", "scene_5.6"],
+        "background": "scene1"
+        },
+    "scene_5.3": {
+        "text": "When you tell him your theory, he seems to believe you and agrees\nto join you. Together, you leave the main hall.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_5.4", "scene_5.6"],
+        "background": "scene1"
+        },
+    "scene_5.4": {
+        "text": "There is a tense air as the two of you walk down the halls. Neither\nof you speak as you venture further into the manor.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_5.5", "scene_5.5"],
+        "background": "scene1"
+        },
+    "scene_5.5": {
+        "text": "You walk around for a few minutes, exploring the other rooms.\nAfter some exploring, you return to the main hall.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_6", "scene_6"],
+        "background": "scene1"
+        },
+    "scene_5.6": {
+        "text": "When you tell him your theory, he seems to believe you and agrees\nto join you. Together, you leave the main hall.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_5.7", "scene_5.7"],
+        "background": "scene1"
+        },
+    "scene_5.7": {
+        "text": "There is a tense air as the two of you walk down the halls. Neither\nof you speak as you venture further into the manor.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_5.8", "scene_5.8"],
+        "background": "scene1"
+        },
+    "scene_5.8": {
+        "text": "You turn the corner, and suddenly, a feeling of dread washes over you.\nYou stop in your tracks, and turn to look behind you.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_5.9", "scene_5.9"],
+        "background": "scene1"
+        },
+    "scene_5.9": {
+        "text": "Your partner is gone.",
+        "options": ["You've been--", "--left alone"],
+        "next_states": ["ending_3", "ending_3"],
+        "background": "scene1"
+        },
+    "ending_3": {
+        "text": "But it is too late. You have reached an ending.\nENDING 3: BETRAYAL",
+        "options": ["Try again?", "Try again?"],
+        "next_states": ["intro", "intro"],
+        "background": "scene1"
+        },
 }
 
 backgrounds = {
