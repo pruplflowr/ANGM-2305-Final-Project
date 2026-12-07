@@ -321,6 +321,78 @@ story_states = {
         "next_states": ["scene_7", "scene_7"],
         "background": "scene1"
         },
+    "scene_7": {
+        "text": "What's happening? Surely they see the pattern--with every\nnew disappearance, your theory only cements itself further.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_7.1", "scene_7.1"],
+        "background": "scene1"
+        },
+    "scene_7.1": {
+        "text": "You recognize a few faces and are silently grateful that\nsome people see sense. You only have to wait out the night.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_7.2", "scene_7.2"],
+        "background": "scene1"
+        },
+    "scene_7.2": {
+        "text": "But as you watch, the man who phoned the authorities gets up\nand begins to leave the room.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_7.3", "scene_7.3"],
+        "background": "scene1"
+        },
+    "scene_7.3": {
+        "text": "You immediately get up to try and stop him but are stopped\nby the man you spoke with earlier. He smiles at you.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_7.4", "scene_7.4"],
+        "background": "scene1"
+        },
+    "scene_7.4": {
+        "text": "'He says he heard the phone ringing,' he tells you.\nYou look at him in confusion--you don't hear anything.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_7.5", "scene_7.5"],
+        "background": "scene1"
+        },
+    "scene_7.5": {
+        "text": "You hope in vain that the man returns, but after much time\nhas passed, you know he's gone, too.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_7.6", "scene_7.6"],
+        "background": "scene1"
+        },
+    "scene_7.6": {
+        "text": "You don't understand what's happening. The man watches you,\nstill smiling.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_7.7", "scene_7.7"],
+        "background": "scene1"
+        },
+    "scene_7.7": {
+        "text": "Suddenly, an urge over takes you--what if the man is still alive?",
+        "options": ["You should go check on him.", "You should go check on him."],
+        "next_states": ["scene_7.8", "scene_7.8"],
+        "background": "scene1"
+        },
+    "scene_7.8": {
+        "text": "As you get up, the man asks you where you are going,\nhis tone airy. You don't respond.",
+        "options": ["Leave the room.", "Leave the room."],
+        "next_states": ["scene_7.9", "scene_7.9"],
+        "background": "scene1"
+        },
+    "scene_7.9": {
+        "text": "It is silent, further in the manor. You can barely hear\nthe rain outside. You continue to walk.",
+        "options": ["What exactly are you looking for?", "Why did you leave the main hall?"],
+        "next_states": ["scene_7.10", "scene_7.10"],
+        "background": "scene1"
+        },
+    "scene_7.10": {
+        "text": "As the thought strikes you, you realize where you are.\nPanic overtakes you--there's no one around.",
+        "options": ["Why exactly--", "--did you leave everyone?"],
+        "next_states": ["ending_4", "ending_4"],
+        "background": "scene1"
+        },
+    "ending_4": {
+        "text": "But it is too late. You have reached the ending.\nENDING 4: INEVITABLE",
+        "options": ["Go back to the beginning.", "Go back to the beginning."],
+        "next_states": ["intro", "intro"],
+        "background": "scene1"
+        }
 }
 
 backgrounds = {
