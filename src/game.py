@@ -118,13 +118,78 @@ story_states = {
         "next_states": ["intro", "intro"],
         "background": "scene1"
         },
+    "scene_3": {
+        "text": "The manor is abuzz as everyone grapples with this new information.\nYou all watch the mysterious man as he talks on the phone.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_3.1", "scene_3.1"],
+        "background": "scene1"
+        },
+    "scene_3.1": {
+        "text": "After some waiting, he hangs up. 'They can't get here in this\nweather', he says. You're on your own. What do you do?",
+        "options": ["Talk to the mysterious man.", "Talk to the woman who found the body."],
+        "next_states": ["scene_3.2", "scene_3.6"],
+        "background": "scene1"
+        },
+    "scene_3.2": {
+        "text": "You approach the mysterious man and ask what he's learned.\nHe tells you he recognizes the body--it's the manor's owner.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_3.3", "scene_3.3"],
+        "background": "scene1"
+        },
+    "scene_3.3": {
+        "text": "Something about him feels...off. He's oddly calm about the\nentire situation. You ask him if you can talk, one-on-one.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_3.4", "scene_3.4"],
+        "background": "scene1"
+        },
+    "scene_3.4": {
+        "text": "He agrees, and you two head to a separate room. Suddenly, the\nair feels colder. You turn to him, and he looks just as confused.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_3.5", "scene_3.5"],
+        "background": "scene1"
+        },
+    "scene_3.5": {
+        "text": "Before you can even get a word out, a sense of dread overtakes you.",
+        "options": ["Are you sure...", "...you have the right person?"],
+        "next_states": ["ending_2", "ending_2"],
+        "background": "scene1"
+        },
+    "ending_2": {
+        "text": "But it is too late. You have reached an ending.\nENDING 2: RED HERRING",
+        "options": ["Try again?", "Try again?"],
+        "next_states": ["intro", "intro"],
+        "background": "scene1"
+        },
+    "scene_3.6": {
+        "text": "You approach the woman who found the dead body. She still\nlooks shaken, and she turns to you warily.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_3.7", "scene_3.7"],
+        "background": "scene1"
+        },
+    "scene_3.7": {
+        "text": "You ask her if she's alright. She shakes her head vigorously--she\ndoesn't want to talk.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_3.8", "scene_3.8"],
+        "background": "scene1"
+        },
+    "scene_3.8": {
+        "text": "She leaves the room, muttering something about privacy. You turn\nto the other guests, who seem to be idling around nervously.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_3.9", "scene_3.9"],
+        "background": "scene1"
+        },
+    "scene_3.9": {
+        "text": "Not two minutes later, a sense of something gone amiss washes over\nyou. You feel like something has happened to the woman.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_4", "scene_4"],
+        "background": "scene1"
+        },
 }
 
 backgrounds = {
     "scene1": Scene("test_background1.jpg"),
     "scene2": Scene("test_background2.jpg")
 }
-# BACKGROUNDS TO ADD: Main hall, hallway, blank
 
 def display_story(state):
     font = pygame.font.SysFont('Cambria Math', 24)
