@@ -292,6 +292,36 @@ story_states = {
         "next_states": ["intro", "intro"],
         "background": "scene1"
         },
+    "scene_6": {
+        "text": "You may be onto something. Even if your theory is wrong, it doesn't\nhurt to tell the others. You go around and share information.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_6.1", "scene_6.1"],
+        "background": "scene1"
+        },
+    "scene_6.1": {
+        "text": "Some believe you. Others don't. Most simply choose to err on\nthe side of caution, and heed your warning.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_6.2", "scene_6.2"],
+        "background": "scene1"
+        },
+    "scene_6.2": {
+        "text": "But, as the night continues on, and the rain continues to pound\nat the windows, the crowds slowly dwindle.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_6.3", "scene_6.3"],
+        "background": "scene1"
+        },
+    "scene_6.3": {
+        "text": "Some try to leave the manor themselves. Others mean well, and\nleave to find rations for. Whatever the case, they don't return.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_6.4", "scene_6.4"],
+        "background": "scene1"
+        },
+    "scene_6.4": {
+        "text": "And soon, the manor has fallen silent.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_7", "scene_7"],
+        "background": "scene1"
+        },
 }
 
 backgrounds = {
