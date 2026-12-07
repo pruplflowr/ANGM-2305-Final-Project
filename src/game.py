@@ -1,5 +1,4 @@
 import pygame
-import sys
 
 pygame.init()
 pygame.font.init()
@@ -347,10 +346,8 @@ def update_story(choice, story_states, current_state):
     if state_info["options"]:
         next_state = state_info["next_states"][choice]
         background = backgrounds[state_info["background"]]
-        print(f"Player chose option {choice + 1}: {state_info['options'][choice]}")
         return(next_state, background)
     else:
-        print("No further choices available.")
         return current_state
 
 def main():
@@ -361,7 +358,6 @@ def main():
     
     while running:
         for event in pygame.event.get():
-            options = story_states[current_state]["options"]
             next_states = story_states[current_state]["next_states"]
             if event.type == pygame.QUIT:
                 running = False
