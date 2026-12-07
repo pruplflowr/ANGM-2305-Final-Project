@@ -184,6 +184,48 @@ story_states = {
         "next_states": ["scene_4", "scene_4"],
         "background": "scene1"
         },
+    "scene_4": {
+        "text": "Praying you may be wrong, you hurriedly follow in her footsteps.\nUpon hearing the commotion, a few others join you.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_4.1", "scene_4.1"],
+        "background": "scene1"
+        },
+    "scene_4.1": {
+        "text": "You've barely turned two corners before you see her body, lying still\n on the floor.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_4.2", "scene_4.2"],
+        "background": "scene1"
+        },
+    "scene_4.2": {
+        "text": "'...Aren't you the last one who spoke to her?', one of the people who\naccompanied you asks, a tint of suspicion in their voice.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_4.3", "scene_4.3"],
+        "background": "scene1"
+        },
+    "scene_4.3": {
+        "text": "Before you can defend yourself, another person runs off back to the\nmain hall. When you return, everyone regards you with trepidation.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_4.4", "scene_4.4"],
+        "background": "scene1"
+        },
+    "scene_4.4": {
+        "text": "You sit alone to the side for a while. Eventually, a man approaches\nyou. 'I don't think you did it,' he says.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_4.5", "scene_4.5"],
+        "background": "scene1"
+        },
+    "scene_4.5": {
+        "text": "You thank him, though he can't possibly know for sure. The two of you\nwatch as another person exits the room to look around.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_4.6", "scene_4.6"],
+        "background": "scene1"
+        },
+    "scene_4.6": {
+        "text": "After another 10 minutes have passed, a group of three decides to\ncheck on the person who left. They return, looking shaken.",
+        "options": ["Continue.", "Continue."],
+        "next_states": ["scene_5", "scene_5"],
+        "background": "scene1"
+        },
 }
 
 backgrounds = {
