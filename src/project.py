@@ -400,7 +400,7 @@ backgrounds = {
 }
 
 def display_story(state):
-    font = pygame.font.SysFont('Cambria Math', 24)
+    font = pygame.font.SysFont('Zpix', 18)
     text = font.render(story_states[state]["text"], True, 'White')
     screen.blit(text, (50, 50))
 
